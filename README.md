@@ -1,4 +1,4 @@
-# Dream-Recorder
+DREAM RECORDER
 A futuristic gadget that records and recreates dreams.
 
 Key Features
@@ -6,3 +6,6 @@ Key Features
 - Converts dreams into videos.
 - Allows replaying memories.
 - Saves favourite dreams.
+- 
+Future Upgrades
+- AI-powered dream interpretation.
